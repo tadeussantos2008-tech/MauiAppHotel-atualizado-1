@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.SobrePage"
+             Title="Sobre"
+             BackgroundColor="#F0F4FF">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="14">
+
+            <!-- Header -->
+            <Border BackgroundColor="#1B3A6B" Padding="20,18">
+                <Border.StrokeShape><RoundRectangle CornerRadius="14" /></Border.StrokeShape>
+                <VerticalStackLayout Spacing="6" HorizontalOptions="Center">
+                    <Label Text="🏨" FontSize="48" HorizontalOptions="Center" />
+                    <Label Text="App Hotel" FontSize="22" FontAttributes="Bold"
+                           TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="v2.0 — Agenda 14" FontSize="12"
+                           TextColor="#A8C4E8" HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Desenvolvedor -->
+            <Border BackgroundColor="White" Stroke="#D6E4F7" StrokeThickness="1" Padding="16">
+                <Border.StrokeShape><RoundRectangle CornerRadius="12" /></Border.StrokeShape>
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="👨‍💻 Desenvolvedor" FontSize="15" FontAttributes="Bold" TextColor="#1B3A6B" />
+                    <BoxView HeightRequest="1" Color="#E8F0FB" />
+                    <Label Text="👤  Tadeu Souza Santos"           FontSize="13" TextColor="#333" />
+                    <Label Text="🎓  Técnico em Dev. de Sistemas"  FontSize="13" TextColor="#333" />
+                    <Label Text="🏫  Centro Paula Souza — ETEC"    FontSize="13" TextColor="#333" />
+                    <Label Text="📅  Ano: 2024"                    FontSize="13" TextColor="#333" />
+                    <Label Text="📘  Programação Mobile I"         FontSize="13" TextColor="#333" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Conceitos aplicados -->
+            <Border BackgroundColor="White" Stroke="#D6E4F7" StrokeThickness="1" Padding="16">
+                <Border.StrokeShape><RoundRectangle CornerRadius="12" /></Border.StrokeShape>
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="📚 Conceitos Aplicados — Agenda 14"
+                           FontSize="15" FontAttributes="Bold" TextColor="#1B3A6B" />
+                    <BoxView HeightRequest="1" Color="#E8F0FB" />
+                    <Label Text="✅  Orientação a Objetos (POO)"      FontSize="13" TextColor="#333" />
+                    <Label Text="✅  Classes com get/set"             FontSize="13" TextColor="#333" />
+                    <Label Text="✅  Encapsulamento"                  FontSize="13" TextColor="#333" />
+                    <Label Text="✅  List&lt;&gt; — Array de objetos" FontSize="13" TextColor="#333" />
+                    <Label Text="✅  Composição de objetos"           FontSize="13" TextColor="#333" />
+                    <Label Text="✅  BindingContext"                  FontSize="13" TextColor="#333" />
+                    <Label Text="✅  Validação de DatePicker"         FontSize="13" TextColor="#333" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Tecnologias -->
+            <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" ColumnSpacing="10" RowSpacing="10">
+                <Border Grid.Row="0" Grid.Column="0" BackgroundColor="#EBF2FF" Stroke="#D6E4F7" Padding="12">
+                    <Border.StrokeShape><RoundRectangle CornerRadius="10"/></Border.StrokeShape>
+                    <VerticalStackLayout>
+                        <Label Text=".NET MAUI" FontAttributes="Bold" TextColor="#1B3A6B" FontSize="13"/>
+                        <Label Text="Framework"  TextColor="#666" FontSize="11"/>
+                    </VerticalStackLayout>
+                </Border>
+                <Border Grid.Row="0" Grid.Column="1" BackgroundColor="#E8F5E9" Stroke="#C8E6C9" Padding="12">
+                    <Border.StrokeShape><RoundRectangle CornerRadius="10"/></Border.StrokeShape>
+                    <VerticalStackLayout>
+                        <Label Text="C# 12"      FontAttributes="Bold" TextColor="#2E7D32" FontSize="13"/>
+                        <Label Text="Linguagem"  TextColor="#666" FontSize="11"/>
+                    </VerticalStackLayout>
+                </Border>
+                <Border Grid.Row="1" Grid.Column="0" BackgroundColor="#FCE4EC" Stroke="#F8BBD0" Padding="12">
+                    <Border.StrokeShape><RoundRectangle CornerRadius="10"/></Border.StrokeShape>
+                    <VerticalStackLayout>
+                        <Label Text="XAML"       FontAttributes="Bold" TextColor="#C62828" FontSize="13"/>
+                        <Label Text="Interface"  TextColor="#666" FontSize="11"/>
+                    </VerticalStackLayout>
+                </Border>
+                <Border Grid.Row="1" Grid.Column="1" BackgroundColor="#F3E5F5" Stroke="#E1BEE7" Padding="12">
+                    <Border.StrokeShape><RoundRectangle CornerRadius="10"/></Border.StrokeShape>
+                    <VerticalStackLayout>
+                        <Label Text=".NET 8.0"   FontAttributes="Bold" TextColor="#6A1B9A" FontSize="13"/>
+                        <Label Text="Plataforma" TextColor="#666" FontSize="11"/>
+                    </VerticalStackLayout>
+                </Border>
+            </Grid>
+
+            <Button Text="Voltar"
+                    Clicked="Button_Voltar_Clicked"
+                    BackgroundColor="Transparent"
+                    TextColor="#1B3A6B"
+                    BorderColor="#1B3A6B"
+                    BorderWidth="1"
+                    CornerRadius="10"
+                    Margin="0,6,0,20" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
